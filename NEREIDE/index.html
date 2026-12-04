@@ -1,0 +1,17 @@
+<!doctype html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NEREIDE · Digital Twin</title><link rel="stylesheet" href="../shared/theme.css?v=5"><link rel="stylesheet" href="styles.css?v=5"></head>
+<body class="nereide"><main class="system-shell">
+  <header class="system-header"><div class="system-brand"><span class="system-mark">N</span><span><strong>NEREIDE</strong><small>NAVAL DIGITAL TWIN</small></span></div><span class="live-chip"><i class="state-dot"></i> SYNC 1 HZ</span></header>
+  <section class="metric-grid twin-metrics"><div class="metric"><span>RISCHIO</span><strong id="riskValue">08</strong></div><div class="metric"><span>READINESS</span><strong id="readinessValue" class="good">96%</strong></div><div class="metric"><span>ASSET CRITICI</span><strong id="criticalValue">0</strong></div><div class="metric"><span>SCENARIO</span><strong id="scenarioValue">BASE</strong></div></section>
+  <section class="preview-banner panel hidden" id="previewBanner"><span>ANTEPRIMA ATHENA · NON APPLICATA</span><strong id="previewTitle">—</strong><p id="previewDetail">Il digital twin mostra temporaneamente l'effetto previsto.</p></section>
+  <section class="twin panel" id="twin"><svg viewBox="0 0 900 500" preserveAspectRatio="none" aria-hidden="true"><path d="M120 100 C240 80 280 90 375 105"/><path d="M420 120 C510 140 530 185 575 210"/><path d="M130 145 C250 210 275 250 355 270"/><path d="M405 285 C500 290 520 290 585 285"/><path d="M640 300 C700 335 725 365 745 405"/><path d="M795 410 C835 415 850 405 875 395"/></svg>
+    <article class="asset" data-asset="shore" style="--x:10%;--y:16%"><span>⌂</span><div><small>SHORE</small><strong>Operations Center</strong><em>Nominale</em></div></article>
+    <article class="asset" data-asset="satcom" style="--x:40%;--y:16%"><span>◉</span><div><small>SPACE LINK</small><strong>SATCOM Gateway</strong><em>Nominale</em></div></article>
+    <article class="asset" data-asset="bridge" style="--x:62%;--y:35%"><span>⌁</span><div><small>NAVIGATION</small><strong>Bridge · GNSS/INS</strong><em>Nominale</em></div></article>
+    <article class="asset defence" data-asset="dmz" style="--x:36%;--y:52%"><span>◇</span><div><small>DEFENCE</small><strong>DMZ · IDS</strong><em>Monitoraggio</em></div></article>
+    <article class="asset" data-asset="it" style="--x:63%;--y:54%"><span>▦</span><div><small>SHIP IT</small><strong>Servizi di bordo</strong><em>Nominale</em></div></article>
+    <article class="asset defence" data-asset="ot" style="--x:76%;--y:78%"><span>⛨</span><div><small>OT ZONE</small><strong>Industrial Firewall</strong><em>Protetto</em></div></article>
+    <article class="asset" data-asset="plc" style="--x:91%;--y:74%"><span>⚙</span><div><small>PROPULSION</small><strong>PLC motore</strong><em>78 RPM</em></div></article>
+    <div class="legend"><span><i class="nominal"></i>Nominale</span><span><i class="degraded"></i>Degradato</span><span><i class="critical"></i>Critico</span><span><i class="contained"></i>Contenuto</span></div>
+  </section>
+  <section class="causality panel panel-pad"><div class="section-title"><div><span class="eyebrow">CAUSAL CHAIN</span><h2>Effetti sul quadro cyber-fisico</h2></div></div><ol id="causalLog"></ol></section>
+</main><script type="module" src="app.js?v=5"></script></body></html>

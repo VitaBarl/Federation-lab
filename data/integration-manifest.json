@@ -1,0 +1,16 @@
+{
+  "name": "TRIDENT FUSION LAB",
+  "version": "1.0.0",
+  "mode": "safe-local-simulation",
+  "components": [
+    { "name": "TRIDENT SHIELD DEMO", "role": "scenario orchestration and inject timeline" },
+    { "name": "ATHENA", "role": "P x D x L x E reasoning and countermeasure ranking" },
+    { "name": "NEREIDE Naval Digital Twin", "role": "cyber-physical asset state and mission impact visualization" }
+  ],
+  "safety": {
+    "offensive_network_traffic": false,
+    "real_asset_interaction": false,
+    "filesystem_encryption": false,
+    "browser_state_only": true
+  }
+}

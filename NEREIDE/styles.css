@@ -1,0 +1,57 @@
+:root{--accent:var(--cyan)}
+.twin-metrics{margin-bottom:9px}
+.twin-metrics{grid-template-columns:repeat(4,1fr)}
+.preview-banner{margin-bottom:9px;padding:9px 11px;border-color:#655391;background:linear-gradient(100deg,#292140,#0a1b25)}
+.preview-banner span,.preview-banner strong{display:block}
+.preview-banner span{color:#bfa9ff;font-size:.55rem;font-weight:900;letter-spacing:.1em}
+.preview-banner strong{margin-top:4px;font-size:.72rem}
+.preview-banner p{margin:3px 0 0;color:var(--muted);font-size:.59rem}
+.twin.previewing{border-color:#7660a8;box-shadow:inset 0 0 34px rgba(170,140,255,.08)}
+.twin.previewing:after{content:"SIMULAZIONE";position:absolute;left:13px;top:11px;padding:4px 6px;border:1px solid #695792;border-radius:5px;color:#c9b8f8;background:#211b35;font:800 .52rem ui-monospace,monospace;letter-spacing:.08em}
+.twin{position:relative;min-height:480px;overflow:hidden;background-image:linear-gradient(rgba(48,90,110,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(48,90,110,.12) 1px,transparent 1px),radial-gradient(circle at 65% 48%,rgba(18,83,93,.32),transparent 38%);background-size:30px 30px,30px 30px,auto}
+.twin:before{content:"DT-07 · M/V ADRIATICA";position:absolute;right:13px;top:11px;color:#3f6678;font:700 .58rem ui-monospace,monospace;letter-spacing:.1em}
+.twin svg{position:absolute;inset:0;width:100%;height:100%}
+.twin path{fill:none;stroke:#2a5569;stroke-width:2;stroke-dasharray:7 7;vector-effect:non-scaling-stroke}
+.twin path.active{stroke:var(--red);animation:flow 1s linear infinite}
+.twin path.defended{stroke:var(--cyan);animation:flow 1.5s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}
+}
+.asset{--node:var(--cyan);position:absolute;left:clamp(72px,var(--x),calc(100% - 72px));top:var(--y);transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;width:145px;min-height:62px;padding:8px;border:1px solid #2a5161;border-radius:9px;background:rgba(8,24,35,.95);box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.asset>span{width:30px;height:30px;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--node) 45%,#203946);border-radius:6px;color:var(--node)}
+.asset small,.asset strong,.asset em{display:block}
+.asset small{color:var(--muted);font-size:.52rem;letter-spacing:.08em}
+.asset strong{margin:3px 0;font-size:.66rem}
+.asset em{color:var(--node);font-size:.58rem;font-style:normal}
+.asset:after{content:"";position:absolute;right:7px;top:7px;width:6px;height:6px;border-radius:50%;background:var(--node);box-shadow:0 0 8px var(--node)}
+.asset.defence{--node:var(--blue)}
+.asset.degraded{--node:var(--amber);border-color:#755c35}
+.asset.critical{--node:var(--red);border-color:#803740;animation:pulse 1s ease-in-out infinite}
+.asset.contained{--node:var(--purple);border-color:#62528c}
+@keyframes pulse{50%{box-shadow:0 0 25px rgba(255,93,108,.25)}
+}
+.legend{position:absolute;left:14px;bottom:10px;display:flex;gap:9px;color:var(--muted);font-size:.56rem}
+.legend span{display:flex;align-items:center;gap:4px}
+.legend i{width:6px;height:6px;border-radius:50%}
+.legend .nominal{background:var(--cyan)}
+.legend .degraded{background:var(--amber)}
+.legend .critical{background:var(--red)}
+.legend .contained{background:var(--purple)}
+.causality{margin-top:9px}
+.causality ol{list-style:none;margin:9px 0 0;padding:0;display:grid;gap:5px}
+.causality li{display:grid;grid-template-columns:auto 1fr;gap:7px;padding:7px;border-left:2px solid var(--accent);background:#071620}
+.causality li.preview-cause{border-color:var(--purple);background:#1d1930}
+.causality li b{font-size:.61rem}
+.causality li p{margin:2px 0 0;color:var(--muted);font-size:.59rem;line-height:1.35}
+.cause-source{padding:4px 5px;border-radius:4px;background:#103128;color:var(--cyan);font-size:.52rem;font-weight:800;align-self:start}
+@media(max-width:600px){.twin-metrics{grid-template-columns:repeat(2,1fr)}
+.twin{min-height:680px}
+.asset{left:50%!important;top:auto!important;width:78%}
+.asset:nth-of-type(1){top:50px!important}
+.asset:nth-of-type(2){top:135px!important}
+.asset:nth-of-type(3){top:220px!important}
+.asset:nth-of-type(4){top:305px!important}
+.asset:nth-of-type(5){top:390px!important}
+.asset:nth-of-type(6){top:475px!important}
+.asset:nth-of-type(7){top:560px!important}
+.twin svg{display:none}
+}
